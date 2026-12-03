@@ -126,3 +126,12 @@ Exploring a unified view of software delivery workflows, connecting development 
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+<p align="center">
+  <img
+    src="https://github.com/GuruTej-15/GuruTej-15/blob/output/github-snake-dark.svg"
+    alt="GitHub Snake"
+  />
+</p>
+
